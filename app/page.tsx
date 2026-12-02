@@ -3,6 +3,7 @@ import HeroSection from '@/components/sections/HeroSection'
 import EssenceCards from '@/components/sections/EssenceCards'
 import ProgramsSection from '@/components/sections/ProgramsSection'
 import CommunitySection from '@/components/sections/CommunitySection'
+import BlogTeaser from '@/components/sections/BlogTeaser'
 import CTASection from '@/components/sections/CTASection'
 
 export const metadata: Metadata = {
@@ -19,6 +20,7 @@ export default function HomePage() {
       <EssenceCards />
       <ProgramsSection />
       <CommunitySection />
+      <BlogTeaser />
       <CTASection />
     </>
   )
